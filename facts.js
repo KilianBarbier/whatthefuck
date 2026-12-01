@@ -6504,38 +6504,73 @@ const FACTS = [
   "explanation": "L'eau parfaitement pure est un très mauvais conducteur électrique. Dans la vie courante, l'eau contient des minéraux et des impuretés qui se séparent en ions, et ce sont eux qui transportent le courant. C'est pourquoi l'eau du robinet, de la mer ou celle d'un bain est dangereuse avec l'électricité."
  },
  {
-  "text": "L'animal national de l'Écosse est la licorne, présente sur ses armoiries royales depuis le XIIe siècle.",
+  "text": "L'animal national de l'Écosse est la licorne, qui figure depuis des siècles sur les armoiries royales écossaises.",
   "source": "Perplexity",
-  "question": "Est-il vrai que l'animal national de l'Écosse est la licorne, présente sur ses armoiries royales depuis le XIIe siècle ?",
-  "url": "https://www.perplexity.ai/search?q=Est-il%20vrai%20que%20l'animal%20national%20de%20l'%C3%89cosse%20est%20la%20licorne%2C%20pr%C3%A9sente%20sur%20ses%20armoiries%20royales%20depuis%20le%20XIIe%20si%C3%A8cle%20%3F",
-  "explanation": "La licorne apparaît dans l'héraldique écossaise au XIIe siècle sous Guillaume Ier, et le roi Jacques III l'utilise sur des pièces d'or au XVe siècle. Symbole de pureté et de puissance, elle était réputée indomptable, ce qui plaisait à un royaume jaloux de son indépendance. Sur les armoiries royales du Royaume-Uni, la licorne écossaise fait face au lion anglais."
+  "question": "Est-il vrai que l'animal national de l'Écosse est la licorne, qui figure depuis des siècles sur les armoiries royales écossaises ?",
+  "url": "https://www.perplexity.ai/search?q=Est-il%20vrai%20que%20l'animal%20national%20de%20l'%C3%89cosse%20est%20la%20licorne%2C%20qui%20figure%20depuis%20des%20si%C3%A8cles%20sur%20les%20armoiries%20royales%20%C3%A9cossaises%20%3F",
+  "explanation": "Symbole de pureté et de puissance, la licorne était réputée impossible à dompter, une image qui convenait à un royaume attaché à son indépendance. La tradition fait remonter son apparition au règne de Guillaume Ier, au XIIe siècle, mais les plus anciennes traces conservées sont plus tardives, autour du XVe siècle. Sur les armoiries royales du Royaume-Uni, la licorne écossaise fait aujourd'hui face au lion anglais."
  },
  {
-  "text": "En avril 1945, le sous-marin U-1206 a coulé au large de l'Écosse après une mauvaise manipulation de ses toilettes high-tech, qui a inondé la coque d'eau de mer.",
+  "text": "De 1998 à 2021, la ville de Christchurch, en Nouvelle-Zélande, a payé un « sorcier officiel », Ian Brackenbury Channell, 16 000 dollars néo-zélandais par an pour accomplir des « actes de sorcellerie ».",
   "source": "Perplexity",
-  "question": "Est-il vrai qu'en avril 1945, le sous-marin U-1206 a coulé au large de l'Écosse après une mauvaise manipulation de ses toilettes high-tech, qui a inondé la coque d'eau de mer ?",
-  "url": "https://www.perplexity.ai/search?q=Est-il%20vrai%20qu'en%20avril%201945%2C%20le%20sous-marin%20U-1206%20a%20coul%C3%A9%20au%20large%20de%20l'%C3%89cosse%20apr%C3%A8s%20une%20mauvaise%20manipulation%20de%20ses%20toilettes%20high-tech%2C%20qui%20a%20inond%C3%A9%20la%20coque%20d'eau%20de%20mer%20%3F",
-  "explanation": "Les toilettes du U-1206 étaient un modèle sophistiqué permettant de les vider en profondeur, mais leur procédure en plusieurs étapes demandait un technicien formé. Le 14 avril 1945, une erreur de manipulation a fait entrer de l'eau de mer, qui a atteint les batteries situées dessous et dégagé du chlore toxique. Le commandant a dû faire surface, le sous-marin a été repéré et l'équipage l'a sabordé ; quatre hommes sont morts, les autres ont été faits prisonniers."
+  "question": "Est-il vrai que de 1998 à 2021, la ville de Christchurch, en Nouvelle-Zélande, a payé un « sorcier officiel », Ian Brackenbury Channell, 16 000 dollars néo-zélandais par an pour accomplir des « actes de sorcellerie » ?",
+  "url": "https://www.perplexity.ai/search?q=Est-il%20vrai%20que%20de%201998%20%C3%A0%202021%2C%20la%20ville%20de%20Christchurch%2C%20en%20Nouvelle-Z%C3%A9lande%2C%20a%20pay%C3%A9%20un%20%C2%AB%20sorcier%20officiel%20%C2%BB%2C%20Ian%20Brackenbury%20Channell%2C%2016%20000%20dollars%20n%C3%A9o-z%C3%A9landais%20par%20an%20pour%20accomplir%20des%20%C2%AB%20actes%20de%20sorcellerie%20%C2%BB%20%3F",
+  "explanation": "Ian Brackenbury Channell, connu sous le nom de « Wizard of New Zealand », animait depuis des décennies la place de la cathédrale de Christchurch en robe et chapeau pointu. Le conseil municipal le rémunérait pour promouvoir la ville, soit environ 368 000 dollars néo-zélandais au total. En 2021, la ville a mis fin au contrat ; il a annoncé qu'il continuerait à être sorcier, bénévolement."
  },
  {
-  "text": "En 1923, le jockey Frank Hayes a remporté une course à Belmont Park alors qu'il était mort : il avait succombé à une crise cardiaque en pleine course, mais son corps est resté en selle jusqu'à l'arrivée.",
+  "text": "Le 1er avril 1957, l'émission Panorama de la BBC a diffusé un reportage montrant des paysans suisses récoltant des spaghettis sur des arbres, et des centaines de téléspectateurs ont appelé pour savoir comment en faire pousser.",
   "source": "Perplexity",
-  "question": "Est-il vrai qu'en 1923, le jockey Frank Hayes a remporté une course à Belmont Park alors qu'il était mort : il avait succombé à une crise cardiaque en pleine course, mais son corps est resté en selle jusqu'à l'arrivée ?",
-  "url": "https://www.perplexity.ai/search?q=Est-il%20vrai%20qu'en%201923%2C%20le%20jockey%20Frank%20Hayes%20a%20remport%C3%A9%20une%20course%20%C3%A0%20Belmont%20Park%20alors%20qu'il%20%C3%A9tait%20mort%20%3A%20il%20avait%20succomb%C3%A9%20%C3%A0%20une%20crise%20cardiaque%20en%20pleine%20course%2C%20mais%20son%20corps%20est%20rest%C3%A9%20en%20selle%20jusqu'%C3%A0%20l'arriv%C3%A9e%20%3F",
-  "explanation": "Frank Hayes était entraîneur et palefrenier, et montait pour la première fois en course officielle sur la jument Sweet Kiss. Il aurait perdu beaucoup de poids très vite pour respecter la limite imposée, ce qui a pu contribuer à son malaise cardiaque. Il est resté accroché à sa monture qui a franchi la ligne en tête ; on ne s'est aperçu de sa mort qu'après l'arrivée. Il reste le seul jockey connu à avoir gagné une course après sa mort."
+  "question": "Est-il vrai que le 1er avril 1957, l'émission Panorama de la BBC a diffusé un reportage montrant des paysans suisses récoltant des spaghettis sur des arbres, et des centaines de téléspectateurs ont appelé pour savoir comment en faire pousser ?",
+  "url": "https://www.perplexity.ai/search?q=Est-il%20vrai%20que%20le%201er%20avril%201957%2C%20l'%C3%A9mission%20Panorama%20de%20la%20BBC%20a%20diffus%C3%A9%20un%20reportage%20montrant%20des%20paysans%20suisses%20r%C3%A9coltant%20des%20spaghettis%20sur%20des%20arbres%2C%20et%20des%20centaines%20de%20t%C3%A9l%C3%A9spectateurs%20ont%20appel%C3%A9%20pour%20savoir%20comment%20en%20faire%20pousser%20%3F",
+  "explanation": "Ce canular de trois minutes, imaginé par le caméraman Charles de Jaeger, a été vu par environ 8 millions de personnes. Dans le Royaume-Uni de l'époque, les spaghettis restaient un plat peu connu, ce qui a rendu la blague crédible. À ceux qui demandaient comment cultiver leur propre arbre, la BBC répondait de planter un brin de spaghetti dans une boîte de sauce tomate et d'espérer. C'est l'un des premiers poissons d'avril de l'histoire de la télévision."
  },
  {
-  "text": "Le 3 mars 1876, il a plu des morceaux de viande pendant quelques minutes sur une ferme du comté de Bath, dans le Kentucky.",
+  "text": "En mars 2007, environ 170 soldats de l'armée suisse se sont perdus de nuit pendant un exercice et ont envahi par erreur le Liechtenstein sur plus de 2 km, sans que le Liechtenstein, qui n'a pas d'armée, s'en aperçoive.",
   "source": "Perplexity",
-  "question": "Est-il vrai que le 3 mars 1876, il a plu des morceaux de viande pendant quelques minutes sur une ferme du comté de Bath, dans le Kentucky ?",
-  "url": "https://www.perplexity.ai/search?q=Est-il%20vrai%20que%20le%203%20mars%201876%2C%20il%20a%20plu%20des%20morceaux%20de%20viande%20pendant%20quelques%20minutes%20sur%20une%20ferme%20du%20comt%C3%A9%20de%20Bath%2C%20dans%20le%20Kentucky%20%3F",
-  "explanation": "Des témoins ont décrit des lambeaux de viande rouge de quelques centimètres tombant d'un ciel dégagé sur une zone d'environ 90 mètres sur 45. Des échantillons analysés à l'époque ont été identifiés comme du poumon, du muscle ou du cartilage, probablement de cheval. L'explication la plus souvent retenue est un groupe de vautours qui auraient régurgité leur repas en vol, comme ils le font pour s'alléger ou se défendre."
+  "question": "Est-il vrai qu'en mars 2007, environ 170 soldats de l'armée suisse se sont perdus de nuit pendant un exercice et ont envahi par erreur le Liechtenstein sur plus de 2 km, sans que le Liechtenstein, qui n'a pas d'armée, s'en aperçoive ?",
+  "url": "https://www.perplexity.ai/search?q=Est-il%20vrai%20qu'en%20mars%202007%2C%20environ%20170%20soldats%20de%20l'arm%C3%A9e%20suisse%20se%20sont%20perdus%20de%20nuit%20pendant%20un%20exercice%20et%20ont%20envahi%20par%20erreur%20le%20Liechtenstein%20sur%20plus%20de%202%20km%2C%20sans%20que%20le%20Liechtenstein%2C%20qui%20n'a%20pas%20d'arm%C3%A9e%2C%20s'en%20aper%C3%A7oive%20%3F",
+  "explanation": "Les soldats, en marche d'entraînement sous la pluie, ont pris un mauvais chemin dans l'obscurité avant de faire demi-tour. C'est la Suisse qui a prévenu le Liechtenstein, qui n'avait rien remarqué ; ce petit pays a supprimé son armée en 1868. Un porte-parole a plaisanté que « ce n'est pas comme s'ils étaient venus avec des hélicoptères d'attaque ». Ce n'était pas une première : en 1976, des soldats suisses et leurs chevaux de bât s'étaient déjà égarés de l'autre côté de la frontière."
  },
  {
-  "text": "Entre 1978 et 1980, l'artiste Michel Lotito, surnommé « Monsieur Mangetout », a mangé un avion Cessna 150 entier, découpé en petits morceaux.",
+  "text": "En 1325, Modène et Bologne se sont affrontées lors d'une bataille qui a fait des milliers de victimes ; Modène en a rapporté comme trophée un seau en bois, toujours conservé dans la ville.",
   "source": "Perplexity",
-  "question": "Est-il vrai qu'entre 1978 et 1980, l'artiste Michel Lotito, surnommé « Monsieur Mangetout », a mangé un avion Cessna 150 entier, découpé en petits morceaux ?",
-  "url": "https://www.perplexity.ai/search?q=Est-il%20vrai%20qu'entre%201978%20et%201980%2C%20l'artiste%20Michel%20Lotito%2C%20surnomm%C3%A9%20%C2%AB%20Monsieur%20Mangetout%20%C2%BB%2C%20a%20mang%C3%A9%20un%20avion%20Cessna%20150%20entier%2C%20d%C3%A9coup%C3%A9%20en%20petits%20morceaux%20%3F",
-  "explanation": "Michel Lotito souffrait de pica, un trouble qui pousse à ingérer des choses non comestibles, et en a fait un spectacle. Il avalait le métal en petits morceaux avec beaucoup d'eau et d'huile minérale, et la paroi de son estomac et de ses intestins était particulièrement épaisse. On estime qu'il a ingéré environ 9 tonnes de métal au cours de sa vie, dont des vélos, des téléviseurs et un cercueil. Il est mort en 2007 de causes naturelles, à 57 ans."
+  "question": "Est-il vrai qu'en 1325, Modène et Bologne se sont affrontées lors d'une bataille qui a fait des milliers de victimes ; Modène en a rapporté comme trophée un seau en bois, toujours conservé dans la ville ?",
+  "url": "https://www.perplexity.ai/search?q=Est-il%20vrai%20qu'en%201325%2C%20Mod%C3%A8ne%20et%20Bologne%20se%20sont%20affront%C3%A9es%20lors%20d'une%20bataille%20qui%20a%20fait%20des%20milliers%20de%20victimes%20%3B%20Mod%C3%A8ne%20en%20a%20rapport%C3%A9%20comme%20troph%C3%A9e%20un%20seau%20en%20bois%2C%20toujours%20conserv%C3%A9%20dans%20la%20ville%20%3F",
+  "explanation": "La bataille de Zappolino a opposé les deux cités rivales et s'est soldée par une victoire de Modène, avec selon les estimations 2 000 à 3 000 morts et blessés. La légende populaire veut que la guerre ait éclaté à cause du vol de ce seau dans un puits de Bologne, mais les historiens pensent qu'il a été emporté comme trophée après la victoire. L'épisode a inspiré le poème héroï-comique « La secchia rapita » (« Le seau enlevé ») d'Alessandro Tassoni, publié en 1622."
+ },
+ {
+  "text": "Selon un témoin, le perroquet du président Andrew Jackson a dû être sorti de ses funérailles, en 1845, parce qu'il n'arrêtait pas de jurer à tue-tête.",
+  "source": "Perplexity",
+  "question": "Est-il vrai que selon un témoin, le perroquet du président Andrew Jackson a dû être sorti de ses funérailles, en 1845, parce qu'il n'arrêtait pas de jurer à tue-tête ?",
+  "url": "https://www.perplexity.ai/search?q=Est-il%20vrai%20que%20selon%20un%20t%C3%A9moin%2C%20le%20perroquet%20du%20pr%C3%A9sident%20Andrew%20Jackson%20a%20d%C3%BB%20%C3%AAtre%20sorti%20de%20ses%20fun%C3%A9railles%2C%20en%201845%2C%20parce%20qu'il%20n'arr%C3%AAtait%20pas%20de%20jurer%20%C3%A0%20tue-t%C3%AAte%20%3F",
+  "explanation": "Le récit vient du révérend William Menefee Norment, présent aux obsèques à l'Hermitage, dans le Tennessee, le 10 juin 1845. Le perroquet, nommé Poll, aurait appris ses jurons au contact de son propriétaire et se serait mis à les crier devant l'assistance. L'anecdote, rapportée dans un livre de 1921, n'est confirmée par aucune autre source indépendante : elle reste plausible mais invérifiable."
+ },
+ {
+  "text": "En avril 1945, le sous-marin U-1206 a dû faire surface au large de l'Écosse, puis être sabordé, après qu'un problème de toilettes a laissé entrer de l'eau de mer dans la coque.",
+  "source": "Perplexity",
+  "question": "Est-il vrai qu'en avril 1945, le sous-marin U-1206 a dû faire surface au large de l'Écosse, puis être sabordé, après qu'un problème de toilettes a laissé entrer de l'eau de mer dans la coque ?",
+  "url": "https://www.perplexity.ai/search?q=Est-il%20vrai%20qu'en%20avril%201945%2C%20le%20sous-marin%20U-1206%20a%20d%C3%BB%20faire%20surface%20au%20large%20de%20l'%C3%89cosse%2C%20puis%20%C3%AAtre%20sabord%C3%A9%2C%20apr%C3%A8s%20qu'un%20probl%C3%A8me%20de%20toilettes%20a%20laiss%C3%A9%20entrer%20de%20l'eau%20de%20mer%20dans%20la%20coque%20%3F",
+  "explanation": "Les toilettes de ce sous-marin étaient un modèle conçu pour être vidé en profondeur, mais leur manipulation était complexe. Le 14 avril 1945, l'eau de mer entrée par la fuite a atteint les batteries situées dessous, qui ont dégagé du chlore toxique : le commandant n'a eu d'autre choix que de remonter. Repéré en surface, le sous-marin a été sabordé ; quelques marins sont morts et les autres ont été faits prisonniers. Le déroulé exact de l'incident varie selon les récits."
+ },
+ {
+  "text": "En 1923, Frank Hayes a remporté une course à Belmont Park alors qu'il était mort : terrassé par une crise cardiaque, il est resté en selle jusqu'à l'arrivée.",
+  "source": "Perplexity",
+  "question": "Est-il vrai qu'en 1923, Frank Hayes a remporté une course à Belmont Park alors qu'il était mort : terrassé par une crise cardiaque, il est resté en selle jusqu'à l'arrivée ?",
+  "url": "https://www.perplexity.ai/search?q=Est-il%20vrai%20qu'en%201923%2C%20Frank%20Hayes%20a%20remport%C3%A9%20une%20course%20%C3%A0%20Belmont%20Park%20alors%20qu'il%20%C3%A9tait%20mort%20%3A%20terrass%C3%A9%20par%20une%20crise%20cardiaque%2C%20il%20est%20rest%C3%A9%20en%20selle%20jusqu'%C3%A0%20l'arriv%C3%A9e%20%3F",
+  "explanation": "Frank Hayes était entraîneur et palefrenier, pas jockey professionnel, et n'avait jamais gagné de course. Le 4 juin 1923, il montait Sweet Kiss, une jument donnée à 20 contre 1, dans une course d'obstacles. Il s'est effondré après la ligne d'arrivée et le médecin de l'hippodrome a conclu à une crise cardiaque survenue pendant la course ; les récits divergent sur le moment exact. La victoire a été homologuée, et le Guinness le reconnaît comme le premier jockey décédé à remporter une course."
+ },
+ {
+  "text": "Le 3 mars 1876, il a plu des morceaux de viande pendant plusieurs minutes, par ciel dégagé, sur une ferme du comté de Bath, dans le Kentucky.",
+  "source": "Perplexity",
+  "question": "Est-il vrai que le 3 mars 1876, il a plu des morceaux de viande pendant plusieurs minutes, par ciel dégagé, sur une ferme du comté de Bath, dans le Kentucky ?",
+  "url": "https://www.perplexity.ai/search?q=Est-il%20vrai%20que%20le%203%20mars%201876%2C%20il%20a%20plu%20des%20morceaux%20de%20viande%20pendant%20plusieurs%20minutes%2C%20par%20ciel%20d%C3%A9gag%C3%A9%2C%20sur%20une%20ferme%20du%20comt%C3%A9%20de%20Bath%2C%20dans%20le%20Kentucky%20%3F",
+  "explanation": "Des lambeaux de viande sont tombés près d'Olympia Springs, et plusieurs scientifiques de l'époque ont examiné des échantillons. L'explication la plus souvent avancée est un groupe de vautours qui auraient régurgité leur repas en vol, comme ils le font pour s'alléger ou se défendre ; mais personne n'a vu d'oiseaux et la théorie n'a jamais été confirmée. Un morceau est toujours conservé au musée d'histoire du comté, qui célèbre l'événement chaque année."
+ },
+ {
+  "text": "Entre 1978 et 1980, Michel Lotito, surnommé « Monsieur Mangetout », a mangé un avion Cessna 150 entier, découpé en petits morceaux.",
+  "source": "Perplexity",
+  "question": "Est-il vrai qu'entre 1978 et 1980, Michel Lotito, surnommé « Monsieur Mangetout », a mangé un avion Cessna 150 entier, découpé en petits morceaux ?",
+  "url": "https://www.perplexity.ai/search?q=Est-il%20vrai%20qu'entre%201978%20et%201980%2C%20Michel%20Lotito%2C%20surnomm%C3%A9%20%C2%AB%20Monsieur%20Mangetout%20%C2%BB%2C%20a%20mang%C3%A9%20un%20avion%20Cessna%20150%20entier%2C%20d%C3%A9coup%C3%A9%20en%20petits%20morceaux%20%3F",
+  "explanation": "Michel Lotito, né en 1950, a fait un spectacle de son pica, un trouble qui pousse à ingérer des choses non comestibles. Il avalait le métal en petits morceaux avec de l'eau et de l'huile minérale, et les médecins ont constaté que la paroi de son estomac était particulièrement épaisse. On estime qu'il a ingéré plus de 9 tonnes de métal au cours de sa vie, dont des vélos, des caddies, des téléviseurs et un cercueil."
  }
 ];
