@@ -6502,5 +6502,40 @@ const FACTS = [
   "question": "Est-il vrai que l'eau pure conduit très mal l'électricité : ce sont surtout les sels dissous dans l'eau qui la rendent conductrice ?",
   "url": "https://www.perplexity.ai/search?q=Est-il%20vrai%20que%20l'eau%20pure%20conduit%20tr%C3%A8s%20mal%20l'%C3%A9lectricit%C3%A9%20%3A%20ce%20sont%20surtout%20les%20sels%20dissous%20dans%20l'eau%20qui%20la%20rendent%20conductrice%20%3F",
   "explanation": "L'eau parfaitement pure est un très mauvais conducteur électrique. Dans la vie courante, l'eau contient des minéraux et des impuretés qui se séparent en ions, et ce sont eux qui transportent le courant. C'est pourquoi l'eau du robinet, de la mer ou celle d'un bain est dangereuse avec l'électricité."
+ },
+ {
+  "text": "L'animal national de l'Écosse est la licorne, présente sur ses armoiries royales depuis le XIIe siècle.",
+  "source": "Perplexity",
+  "question": "Est-il vrai que l'animal national de l'Écosse est la licorne, présente sur ses armoiries royales depuis le XIIe siècle ?",
+  "url": "https://www.perplexity.ai/search?q=Est-il%20vrai%20que%20l'animal%20national%20de%20l'%C3%89cosse%20est%20la%20licorne%2C%20pr%C3%A9sente%20sur%20ses%20armoiries%20royales%20depuis%20le%20XIIe%20si%C3%A8cle%20%3F",
+  "explanation": "La licorne apparaît dans l'héraldique écossaise au XIIe siècle sous Guillaume Ier, et le roi Jacques III l'utilise sur des pièces d'or au XVe siècle. Symbole de pureté et de puissance, elle était réputée indomptable, ce qui plaisait à un royaume jaloux de son indépendance. Sur les armoiries royales du Royaume-Uni, la licorne écossaise fait face au lion anglais."
+ },
+ {
+  "text": "En avril 1945, le sous-marin U-1206 a coulé au large de l'Écosse après une mauvaise manipulation de ses toilettes high-tech, qui a inondé la coque d'eau de mer.",
+  "source": "Perplexity",
+  "question": "Est-il vrai qu'en avril 1945, le sous-marin U-1206 a coulé au large de l'Écosse après une mauvaise manipulation de ses toilettes high-tech, qui a inondé la coque d'eau de mer ?",
+  "url": "https://www.perplexity.ai/search?q=Est-il%20vrai%20qu'en%20avril%201945%2C%20le%20sous-marin%20U-1206%20a%20coul%C3%A9%20au%20large%20de%20l'%C3%89cosse%20apr%C3%A8s%20une%20mauvaise%20manipulation%20de%20ses%20toilettes%20high-tech%2C%20qui%20a%20inond%C3%A9%20la%20coque%20d'eau%20de%20mer%20%3F",
+  "explanation": "Les toilettes du U-1206 étaient un modèle sophistiqué permettant de les vider en profondeur, mais leur procédure en plusieurs étapes demandait un technicien formé. Le 14 avril 1945, une erreur de manipulation a fait entrer de l'eau de mer, qui a atteint les batteries situées dessous et dégagé du chlore toxique. Le commandant a dû faire surface, le sous-marin a été repéré et l'équipage l'a sabordé ; quatre hommes sont morts, les autres ont été faits prisonniers."
+ },
+ {
+  "text": "En 1923, le jockey Frank Hayes a remporté une course à Belmont Park alors qu'il était mort : il avait succombé à une crise cardiaque en pleine course, mais son corps est resté en selle jusqu'à l'arrivée.",
+  "source": "Perplexity",
+  "question": "Est-il vrai qu'en 1923, le jockey Frank Hayes a remporté une course à Belmont Park alors qu'il était mort : il avait succombé à une crise cardiaque en pleine course, mais son corps est resté en selle jusqu'à l'arrivée ?",
+  "url": "https://www.perplexity.ai/search?q=Est-il%20vrai%20qu'en%201923%2C%20le%20jockey%20Frank%20Hayes%20a%20remport%C3%A9%20une%20course%20%C3%A0%20Belmont%20Park%20alors%20qu'il%20%C3%A9tait%20mort%20%3A%20il%20avait%20succomb%C3%A9%20%C3%A0%20une%20crise%20cardiaque%20en%20pleine%20course%2C%20mais%20son%20corps%20est%20rest%C3%A9%20en%20selle%20jusqu'%C3%A0%20l'arriv%C3%A9e%20%3F",
+  "explanation": "Frank Hayes était entraîneur et palefrenier, et montait pour la première fois en course officielle sur la jument Sweet Kiss. Il aurait perdu beaucoup de poids très vite pour respecter la limite imposée, ce qui a pu contribuer à son malaise cardiaque. Il est resté accroché à sa monture qui a franchi la ligne en tête ; on ne s'est aperçu de sa mort qu'après l'arrivée. Il reste le seul jockey connu à avoir gagné une course après sa mort."
+ },
+ {
+  "text": "Le 3 mars 1876, il a plu des morceaux de viande pendant quelques minutes sur une ferme du comté de Bath, dans le Kentucky.",
+  "source": "Perplexity",
+  "question": "Est-il vrai que le 3 mars 1876, il a plu des morceaux de viande pendant quelques minutes sur une ferme du comté de Bath, dans le Kentucky ?",
+  "url": "https://www.perplexity.ai/search?q=Est-il%20vrai%20que%20le%203%20mars%201876%2C%20il%20a%20plu%20des%20morceaux%20de%20viande%20pendant%20quelques%20minutes%20sur%20une%20ferme%20du%20comt%C3%A9%20de%20Bath%2C%20dans%20le%20Kentucky%20%3F",
+  "explanation": "Des témoins ont décrit des lambeaux de viande rouge de quelques centimètres tombant d'un ciel dégagé sur une zone d'environ 90 mètres sur 45. Des échantillons analysés à l'époque ont été identifiés comme du poumon, du muscle ou du cartilage, probablement de cheval. L'explication la plus souvent retenue est un groupe de vautours qui auraient régurgité leur repas en vol, comme ils le font pour s'alléger ou se défendre."
+ },
+ {
+  "text": "Entre 1978 et 1980, l'artiste Michel Lotito, surnommé « Monsieur Mangetout », a mangé un avion Cessna 150 entier, découpé en petits morceaux.",
+  "source": "Perplexity",
+  "question": "Est-il vrai qu'entre 1978 et 1980, l'artiste Michel Lotito, surnommé « Monsieur Mangetout », a mangé un avion Cessna 150 entier, découpé en petits morceaux ?",
+  "url": "https://www.perplexity.ai/search?q=Est-il%20vrai%20qu'entre%201978%20et%201980%2C%20l'artiste%20Michel%20Lotito%2C%20surnomm%C3%A9%20%C2%AB%20Monsieur%20Mangetout%20%C2%BB%2C%20a%20mang%C3%A9%20un%20avion%20Cessna%20150%20entier%2C%20d%C3%A9coup%C3%A9%20en%20petits%20morceaux%20%3F",
+  "explanation": "Michel Lotito souffrait de pica, un trouble qui pousse à ingérer des choses non comestibles, et en a fait un spectacle. Il avalait le métal en petits morceaux avec beaucoup d'eau et d'huile minérale, et la paroi de son estomac et de ses intestins était particulièrement épaisse. On estime qu'il a ingéré environ 9 tonnes de métal au cours de sa vie, dont des vélos, des téléviseurs et un cercueil. Il est mort en 2007 de causes naturelles, à 57 ans."
  }
 ];
