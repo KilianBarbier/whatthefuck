@@ -1,3 +1,35 @@
+:root {
+  --bg: #fff;
+  --fg: #000;
+  --muted: #666;
+  --faint: #999;
+  --soft: #f5f5f5;
+  --line: #ddd;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111;
+    --fg: #f2f2f2;
+    --muted: #aaa;
+    --faint: #888;
+    --soft: #222;
+    --line: #333;
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #111;
+  --fg: #f2f2f2;
+  --muted: #aaa;
+  --faint: #888;
+  --soft: #222;
+  --line: #333;
+  color-scheme: dark;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -18,8 +50,8 @@ body {
 
 body {
   font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-  background: #fff;
-  color: #000;
+  background: var(--bg);
+  color: var(--fg);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -39,7 +71,7 @@ body {
   position: fixed;
   inset: 0;
   z-index: 10;
-  background: #fff;
+  background: var(--bg);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -77,25 +109,25 @@ body {
   font: inherit;
   font-weight: 700;
   padding: 0.7em 1.2em;
-  background: #000;
-  color: #fff;
-  border: 2px solid #000;
+  background: var(--fg);
+  color: var(--bg);
+  border: 2px solid var(--fg);
   cursor: pointer;
 }
 
 .gate-btn:hover {
-  background: #fff;
-  color: #000;
+  background: var(--bg);
+  color: var(--fg);
 }
 
 .gate-btn--ghost {
-  background: #fff;
-  color: #000;
+  background: var(--bg);
+  color: var(--fg);
 }
 
 .gate-btn--ghost:hover {
-  background: #000;
-  color: #fff;
+  background: var(--fg);
+  color: var(--bg);
 }
 
 /* Bouton : noir sur blanc, plat, sans ombre ni dégradé */
@@ -103,16 +135,16 @@ body {
   font-size: clamp(2rem, 9vw, 4rem);
   font-weight: 700;
   padding: 0.4em 0.9em;
-  color: #fff;
-  background: #000;
-  border: 2px solid #000;
+  color: var(--bg);
+  background: var(--fg);
+  border: 2px solid var(--fg);
   cursor: pointer;
   user-select: none;
 }
 
 .wtf-btn:hover {
-  background: #fff;
-  color: #000;
+  background: var(--bg);
+  color: var(--fg);
 }
 
 .wtf-btn:disabled,
@@ -134,7 +166,7 @@ body {
   bottom: -2rem;
   left: 0;
   font-weight: 700;
-  color: #000;
+  color: var(--fg);
   pointer-events: none;
   white-space: nowrap;
   z-index: 20;
@@ -185,7 +217,7 @@ body {
 }
 
 .caption a {
-  color: #000;
+  color: var(--fg);
 }
 
 /* Easter egg : carte "définition de dictionnaire", noir sur blanc */
@@ -216,7 +248,7 @@ body {
 
 .def-rule {
   border: none;
-  border-top: 1px solid #000;
+  border-top: 1px solid var(--fg);
   margin: 1.3rem 0;
 }
 
@@ -230,7 +262,7 @@ body {
   margin-top: 1.2rem;
   font-size: 0.85rem;
   line-height: 1.5;
-  color: #555;
+  color: var(--muted);
 }
 
 /* Page publique : le fait insolite */
@@ -252,7 +284,7 @@ body {
   font-weight: 700;
   background: none;
   border: none;
-  color: #000;
+  color: var(--fg);
   cursor: help;
   vertical-align: super;
 }
@@ -266,8 +298,8 @@ body {
   z-index: 5;
   width: min(80vw, 280px);
   padding: 0.5rem;
-  background: #fff;
-  border: 2px solid #000;
+  background: var(--bg);
+  border: 2px solid var(--fg);
   white-space: normal;
 }
 
@@ -295,16 +327,16 @@ body {
 
 .hint {
   font-size: 0.9rem;
-  color: #666;
+  color: var(--muted);
 }
 
 .source {
   font-size: 0.8rem;
-  color: #666;
+  color: var(--muted);
 }
 
 .source a {
-  color: #666;
+  color: var(--muted);
 }
 
 .actions {
@@ -324,9 +356,9 @@ body {
   text-transform: uppercase;
   text-decoration: none;
   padding: 0.75rem 1.1rem;
-  border: 2px solid #000;
-  background: #fff;
-  color: #000;
+  border: 2px solid var(--fg);
+  background: var(--bg);
+  color: var(--fg);
 }
 
 .reasons {
@@ -334,9 +366,9 @@ body {
   width: min(calc(100vw - 32px), 380px);
   max-height: calc(100vh - 32px);
   padding: 1.5rem;
-  border: 2px solid #000;
-  background: #fff;
-  color: #000;
+  border: 2px solid var(--fg);
+  background: var(--bg);
+  color: var(--fg);
   text-align: center;
 }
 
@@ -356,7 +388,7 @@ body {
   font-size: 0.85rem;
   background: none;
   border: none;
-  color: #666;
+  color: var(--muted);
   text-decoration: underline;
   cursor: pointer;
 }
@@ -370,19 +402,19 @@ body {
   font-size: 0.9rem;
   text-decoration: none;
   padding: 0.6rem 0.9rem;
-  border: 2px solid #000;
-  background: #fff;
-  color: #000;
+  border: 2px solid var(--fg);
+  background: var(--bg);
+  color: var(--fg);
 }
 
 .reason-btn:hover {
-  background: #000;
-  color: #fff;
+  background: var(--fg);
+  color: var(--bg);
 }
 
 .source-btn:hover {
-  background: #000;
-  color: #fff;
+  background: var(--fg);
+  color: var(--bg);
 }
 
 @keyframes pop {
@@ -403,9 +435,9 @@ body {
   width: 40px;
   height: 40px;
   padding: 0;
-  border: 2px solid #000;
-  background: #fff;
-  color: #000;
+  border: 2px solid var(--fg);
+  background: var(--bg);
+  color: var(--fg);
   cursor: pointer;
   display: flex;
   align-items: center;
@@ -426,7 +458,7 @@ body {
 
 .history-subtitle {
   font-size: 0.85rem;
-  color: #999;
+  color: var(--faint);
   margin-top: 0.6rem;
   margin-bottom: 1.5rem;
 }
@@ -453,17 +485,17 @@ body {
 }
 
 .history-menu::-webkit-scrollbar-track {
-  background: #f5f5f5;
+  background: var(--soft);
   margin: 0.5rem 0;
 }
 
 .history-menu::-webkit-scrollbar-thumb {
-  background: #000;
+  background: var(--fg);
 }
 
 .history-scrollbar {
   width: 8px;
-  background: #f5f5f5;
+  background: var(--soft);
   margin: 0.5rem 0;
   position: relative;
   flex-shrink: 0;
@@ -471,7 +503,7 @@ body {
 
 .history-scrollbar-thumb {
   width: 100%;
-  background: #000;
+  background: var(--fg);
   position: absolute;
   top: 0;
   left: 0;
@@ -480,9 +512,9 @@ body {
 
 .history-item {
   padding: 0.75rem;
-  border: 1px solid #ddd;
-  background: #fff;
-  color: #000 !important;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--fg) !important;
   cursor: pointer;
   font-size: 0.9rem;
   text-align: left;
@@ -494,18 +526,18 @@ body {
 }
 
 .history-item:hover {
-  background: #f5f5f5;
-  border-color: #000;
+  background: var(--soft);
+  border-color: var(--fg);
 }
 
 .history-item:focus {
   outline: none;
-  border-color: #000;
+  border-color: var(--fg);
 }
 
 .history-empty {
   padding: 1rem;
-  color: #999;
+  color: var(--faint);
   font-size: 0.9rem;
   text-align: center;
 }
@@ -514,6 +546,29 @@ body {
 .privacy-btn {
   right: auto;
   left: calc(1rem + env(safe-area-inset-left, 0px));
+}
+
+.theme-btn {
+  right: calc(1rem + 48px);
+}
+
+.theme-btn .icon-sun,
+:root[data-theme="dark"] .theme-btn .icon-moon {
+  display: none;
+}
+
+:root[data-theme="dark"] .theme-btn .icon-sun {
+  display: block;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) .theme-btn .icon-moon {
+    display: none;
+  }
+
+  :root:not([data-theme]) .theme-btn .icon-sun {
+    display: block;
+  }
 }
 
 .privacy {
@@ -551,7 +606,7 @@ body {
 }
 
 .privacy-link a {
-  color: #000;
+  color: var(--fg);
 }
 
 /* Page de confidentialité */
@@ -571,7 +626,7 @@ body.page-texte {
   display: inline-block;
   margin-bottom: 2rem;
   font-size: 0.85rem;
-  color: #000;
+  color: var(--fg);
 }
 
 .texte h1 {
@@ -581,7 +636,7 @@ body.page-texte {
 }
 
 .texte .maj {
-  color: #666;
+  color: var(--muted);
   font-size: 0.85rem;
   margin-bottom: 2rem;
 }
@@ -605,11 +660,11 @@ body.page-texte {
 }
 
 .texte a {
-  color: #000;
+  color: var(--fg);
 }
 
 .texte .encadre {
-  border: 2px solid #000;
+  border: 2px solid var(--fg);
   padding: 1.1rem 1.2rem;
   margin: 1rem 0;
 }
@@ -644,5 +699,9 @@ body.page-texte {
   .privacy-btn {
     right: auto;
     left: calc(0.75rem + env(safe-area-inset-left, 0px));
+  }
+
+  .theme-btn {
+    right: calc(0.75rem + 44px);
   }
 }
