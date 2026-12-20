@@ -9,7 +9,7 @@
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     --bg: #111;
     --fg: #f2f2f2;
     --muted: #aaa;
@@ -20,6 +20,15 @@
   }
 }
 
+:root[data-theme="dark"] {
+  --bg: #111;
+  --fg: #f2f2f2;
+  --muted: #aaa;
+  --faint: #888;
+  --soft: #222;
+  --line: #333;
+  color-scheme: dark;
+}
 
 * {
   box-sizing: border-box;
@@ -539,6 +548,28 @@ body {
   left: calc(1rem + env(safe-area-inset-left, 0px));
 }
 
+.theme-btn {
+  right: calc(1rem + 48px);
+}
+
+.theme-btn .icon-sun,
+:root[data-theme="dark"] .theme-btn .icon-moon {
+  display: none;
+}
+
+:root[data-theme="dark"] .theme-btn .icon-sun {
+  display: block;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) .theme-btn .icon-moon {
+    display: none;
+  }
+
+  :root:not([data-theme]) .theme-btn .icon-sun {
+    display: block;
+  }
+}
 
 .privacy {
   width: min(calc(100vw - 32px), 460px);
@@ -668,5 +699,9 @@ body.page-texte {
   .privacy-btn {
     right: auto;
     left: calc(0.75rem + env(safe-area-inset-left, 0px));
+  }
+
+  .theme-btn {
+    right: calc(0.75rem + 44px);
   }
 }
